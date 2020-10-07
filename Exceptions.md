@@ -1,0 +1,1 @@
+![exceptions](https://raw.githubusercontent.com/martinjack/popolniclub/master/doc/exceptions.png)
