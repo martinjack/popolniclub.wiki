@@ -1,5 +1,7 @@
 ![wiki](https://raw.githubusercontent.com/martinjack/popolniclub/master/doc/wiki.png)
 
+Welcome to the PopolniClub wiki!
+
 ## Список ошибок
 | Ответ                                 |
 | :-------------                        |
