@@ -1,13 +1,13 @@
 ![data](https://raw.githubusercontent.com/martinjack/popolniclub/master/doc/data.png)
 
 ## Методы
-* [__construct]()
-* [getRaw]()
-* [getData]()
-* [balance]()
-* [credit]()
-* [transaction]()
-* [status]()
+* [__construct](https://github.com/martinjack/popolniclub/wiki/Data#__construct)
+* [getRaw](https://github.com/martinjack/popolniclub/wiki/Data#getraw)
+* [getData](https://github.com/martinjack/popolniclub/wiki/Data#getdata)
+* [balance](https://github.com/martinjack/popolniclub/wiki/Data#balance)
+* [credit](https://github.com/martinjack/popolniclub/wiki/Data#credit)
+* [transaction](https://github.com/martinjack/popolniclub/wiki/Data#transaction)
+* [status](https://github.com/martinjack/popolniclub/wiki/Data#status)
 
 ### Считывание данных ответа
 #### __construct
