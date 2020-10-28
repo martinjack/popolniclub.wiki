@@ -2,15 +2,15 @@
 
 ## Методы
 
-* [setSumm]()
-* [setTransactionID]()
-* [setTemplateID]()
-* [setPhone]()
-* [setCard]()
-* [setPhoneRecipient]()
-* [addPayment]()
-* [addTransaction]()
-* [setDefault]()
+* [setSumm](https://github.com/martinjack/popolniclub/wiki/Fields#setsumm)
+* [setTransactionID](https://github.com/martinjack/popolniclub/wiki/Fields#settransactionid)
+* [setTemplateID](https://github.com/martinjack/popolniclub/wiki/Fields#settemplateid)
+* [setPhone](https://github.com/martinjack/popolniclub/wiki/Fields#setphone)
+* [setCard](https://github.com/martinjack/popolniclub/wiki/Fields#setcard)
+* [setPhoneRecipient](https://github.com/martinjack/popolniclub/wiki/Fields#setphonerecipient)
+* [addPayment](https://github.com/martinjack/popolniclub/wiki/Fields#addpayment)
+* [addTransaction](https://github.com/martinjack/popolniclub/wiki/Fields#addtransaction)
+* [setDefault](https://github.com/martinjack/popolniclub/wiki/Fields#setdefault)
 
 ### Добавить сумму
 #### setSumm
